@@ -1,6 +1,6 @@
 # Map Features
   * [Using the Mirrors Layer][mirrors_layer]
-  * [Water Reflection Map Properties][water_reflection_map_properties]
+  * [Map Properties][map_properties]
 
 # Mirror Furniture
 * [Creating a Content Pack][content_pack]
@@ -29,7 +29,7 @@
 [mirror_properties]: https://github.com/Floogen/DynamicReflections/wiki/Mirror-Reflection-Properties
 
 [mirrors_layer]: https://github.com/Floogen/DynamicReflections/wiki/Using-the-Mirrors-Layer
-[water_reflection_map_properties]: https://github.com/Floogen/DynamicReflections/wiki/Water-Reflection-Map-Properties
+[map_properties]: https://github.com/Floogen/DynamicReflections/wiki/Map-Properties
 
 
 [smapi_reload]: https://github.com/Floogen/DynamicReflections/wiki/SMAPI-Commands#reloading
