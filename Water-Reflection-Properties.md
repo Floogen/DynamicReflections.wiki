@@ -1,4 +1,4 @@
-These map properties determine how the water reflections act.
+These map properties determine how the water reflections act for that particular location.
 
 Note: These properties will override the player's global water reflection settings, with the exception of `AreWaterReflectionsEnabled`.
 
