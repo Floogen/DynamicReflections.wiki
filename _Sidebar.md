@@ -5,7 +5,7 @@
   * [Basic Example][basic_example]
   * [Animated Example][animated_example]
 
-* [Reflection Properties][general_properties]
+* Reflection Properties
   * [Water Properties][water_properties]
   * [Mirror Properties][mirror_properties]
 
@@ -24,6 +24,9 @@
 [basic_example]: https://github.com/Floogen/DynamicReflections/wiki/Creating-a-Content-Pack#basic-json-example
 [animated_example]: https://github.com/Floogen/DynamicReflections/wiki/Creating-a-Content-Pack#animated-json-example
 
+[general_properties]: https://github.com/Floogen/DynamicReflections/wiki/Framework-Properties
+[water_properties]: https://github.com/Floogen/DynamicReflections/wiki/Water-Reflection-Properties
+[mirror_properties]: https://github.com/Floogen/DynamicReflections/wiki/Mirror-Reflection-Properties
 
 [mirrors_layer]: https://github.com/Floogen/DynamicReflections/wiki/Using-the-Mirrors-Layer
 [water_reflection_map_properties]: https://github.com/Floogen/DynamicReflections/wiki/Water-Reflection-Map-Properties
