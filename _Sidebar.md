@@ -14,7 +14,7 @@
   * [Water Properties][water_properties]
 
 # SMAPI Commands
-  * [Reloading Content Packs][smapi_reload]
+  * [Reloading Changes][smapi_reload]
 <br/><br/>
 
 
