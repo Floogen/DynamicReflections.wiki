@@ -3,7 +3,6 @@
   * [Pack Structure][pack_file_structure]
   * [Required Properties][required_properties]
   * [Basic Example][basic_example]
-  * [Interior Example][interior_example]
   * [Animated Example][animated_example]
 
 * [Reflection Properties][general_properties]
