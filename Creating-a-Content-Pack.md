@@ -62,11 +62,13 @@ To create a reflective surface on modded furniture, Dynamic Reflections makes us
 
 These texture masks can be any color, with the transparent part of the texture being used for areas that should not have a reflective surface.
 For example, from the [Fashionable Mirrors](https://github.com/Floogen/DynamicReflections/tree/development/DynamicReflections/Examples/Fashionable%20Mirrors) pack:
+
 ![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDR%5D%20Fashionable%20Mirrors/Masks/table_mirror_mask.png)
 
 This texture contains three "masks" (white rectangles) that will be used to determine where the mirrors shall be drawn.
 
 The actual furniture texture texture can be seen below.
+
 ![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors/assets/table_mirror.png)
 
 &nbsp;
