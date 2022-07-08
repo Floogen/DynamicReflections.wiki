@@ -9,7 +9,7 @@ Property | Required | Description | Default
 
 ### Map Mirrors
 
-These properties determine how the mirrors on the `Mirrors` layer act when reflecting:
+These **tile** properties determine how the mirrors on the `Mirrors` layer act when reflecting:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `IsMirrorBase` | `true` | If set to `T`, the framework will use that tile as the base for the mirror.<br/>Required to enable reflections for the tile(s). | `F`
