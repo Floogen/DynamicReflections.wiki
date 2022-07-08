@@ -12,7 +12,7 @@ Property | Required | Description | Default
 These properties determine how the mirrors on the `Mirrors` layer act when reflecting:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`IsMirrorBase` | `true` | If set to `T`, the framework will use that tile as the base for the mirror.<br/>Required to enable reflections for the tile(s). | `N/A`
+`IsMirrorBase` | `true` | If set to `T`, the framework will use that tile as the base for the mirror.<br/>Required to enable reflections for the tile(s). | `F`
 `MirrorHeight` | `true` | The height of the mirror, which goes upwards (negative Y) from the tile which has `IsMirrorBase`. | `1`
 `MirrorWidth` | `true` | The width of the mirror, which goes to the right of the tile which has `IsMirrorBase`. | `1`
 `MirrorOverlay` | `false` | The RGBA color to overlay on the reflection. | `255 255 255 255`
