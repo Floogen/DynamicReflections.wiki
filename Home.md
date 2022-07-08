@@ -20,4 +20,4 @@ Dynamic Reflections enables water reflections for water tiles on all maps.
 
 Players are able to set specific settings for the water reflection behavior (e.g. setting a normal or wavy reflection). Individual maps can override these settings via map properties, allowing for map-specific reflection behavior.
 
-See [Water Reflection Map Properties](https://github.com/Floogen/DynamicReflections/wiki/Map-Properties) for details.
+See [Overriding Water Properties](https://github.com/Floogen/DynamicReflections/wiki/Overriding-Water-Properties) for details.
