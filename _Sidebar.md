@@ -10,8 +10,8 @@
   * [Animated Example][animated_example]
 
 # Reflection Properties
-  * [Water Properties][water_properties]
   * [Mirror Properties][mirror_properties]
+  * [Water Properties][water_properties]
 
 # SMAPI Commands
   * [Reloading Content Packs][smapi_reload]
