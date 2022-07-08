@@ -116,3 +116,37 @@ Property |  | Description | Default
 `Mirror` | **Required** | The mirror properties to use for this reflective surface.<br/>[See this page](https://github.com/Floogen/DynamicReflections/wiki/Mirror-Properties) for more details. | `N/A`
 
 [See the Mirror Properties page](https://github.com/Floogen/DynamicReflections/wiki/Mirror-Properties) for details on the available properties for mirrors.
+
+### Basic JSON example
+This is a simple `mirrors.json`, which adds a partially transparent reflection to the Leaning Mirror from the [DGA Fashionable Mirrors](https://github.com/Floogen/DynamicReflections/tree/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors) pack.
+
+```jsonc
+{
+  "FurnitureId": "PeacefulEnd.DGA.FashionableMirrors/Leaning Mirror",
+  "MaskTexture": "leaning_mirror_mask.png",
+  "Mirror": {
+    "Dimensions": {
+      "Width": 32,
+      "Height": 48
+    },
+    "ReflectionOverlay": {
+      "R": 255,
+      "G": 255,
+      "B": 255,
+      "A": 125
+    }
+  }
+}
+```
+
+
+### Basic mask example
+The corresponding `leaning_mirror_mask.png`, which was given in the `MaskTexture` property:
+
+![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDR%5D%20Fashionable%20Mirrors/Masks/leaning_mirror_mask.png)
+
+The DGA furniture texture:
+
+![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors/assets/leaning_mirror.png)
+
+See the [example pack](https://github.com/Floogen/DynamicReflections/tree/development/DynamicReflections/Examples/Fashionable%20Mirrors) for references on how to create mirrors for modded furniture.
