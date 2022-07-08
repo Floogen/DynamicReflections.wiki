@@ -5,7 +5,7 @@
   * [Basic Example][basic_example]
   * [Animated Example][animated_example]
 
-* Reflection Properties
+# Reflection Properties
   * [Water Properties][water_properties]
   * [Mirror Properties][mirror_properties]
 
