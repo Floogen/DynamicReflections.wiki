@@ -154,9 +154,9 @@ See the [example pack](https://github.com/Floogen/DynamicReflections/tree/develo
 ***
 
 ### Animated JSON example
-This is a simple `mirrors.json`, which adds a partially transparent reflection to the Enchanted Mirror from the [DGA Fashionable Mirrors](https://github.com/Floogen/DynamicReflections/tree/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors) pack.
+This is a simple `mirrors.json`, which adds a partially transparent reflection to the Enchanted Mirror from the [DGA Fashionable Mirrors](https://github.com/Floogen/DynamicReflections/tree/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors) pack. Note that the Enchanted Mirror has an animated texture by utilizing [Dynamic Game Assets](https://www.nexusmods.com/stardewvalley/mods/9365). 
 
-Note that the Enchanted Mirror has an animated texture by utilizing [Dynamic Game Assets](https://www.nexusmods.com/stardewvalley/mods/9365).
+Animated textures can be masked by having the mask texture be the same size (width and height) as the actual furniture texture.
 
 ```jsonc
 {
@@ -191,4 +191,4 @@ The DGA furniture texture:
 
 ![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors/assets/enchanted_mirror.png)
 
-Note that the mask texture follows the original animated texture.
+Notice that the mask texture mimics the size and flow of the original animated texture.
