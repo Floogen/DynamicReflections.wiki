@@ -3,7 +3,16 @@
   * [Pack Structure][pack_file_structure]
   * [Required Properties][required_properties]
   * [Basic Example][basic_example]
+  * [Interior Example][interior_example]
   * [Animated Example][animated_example]
+
+* [Reflection Properties][general_properties]
+  * [Water Properties][water_properties]
+  * [Mirror Properties][mirror_properties]
+
+# Map Features
+  * [Using the Mirrors Layer][mirrors_layer]
+  * [Water Reflection Map Properties][water_reflection_map_properties]
 
 # SMAPI Commands
   * [Reloading Content Packs][smapi_reload]
@@ -15,5 +24,10 @@
 [required_properties]: https://github.com/Floogen/DynamicReflections/wiki/Creating-a-Content-Pack#defining-the-mirrors
 [basic_example]: https://github.com/Floogen/DynamicReflections/wiki/Creating-a-Content-Pack#basic-json-example
 [animated_example]: https://github.com/Floogen/DynamicReflections/wiki/Creating-a-Content-Pack#animated-json-example
+
+
+[mirrors_layer]: https://github.com/Floogen/DynamicReflections/wiki/Using-the-Mirrors-Layer
+[water_reflection_map_properties]: https://github.com/Floogen/DynamicReflections/wiki/Water-Reflection-Map-Properties
+
 
 [smapi_reload]: https://github.com/Floogen/DynamicReflections/wiki/SMAPI-Commands#reloading
