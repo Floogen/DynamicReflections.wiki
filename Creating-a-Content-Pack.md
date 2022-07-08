@@ -55,6 +55,21 @@ It is important to note that the `manifest.json` file must contain the following
 **Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Dynamic Reflections [found here](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/DynamicReflections.csproj#L3).
 
 &nbsp;
+# Creating a Mirror Mask
+
+### The mask image
+To create a reflective surface on modded furniture, Dynamic Reflections makes use of texture masks to determine where to place the surfaces.
+
+These texture masks can be any color, with the transparent part of the texture being used for areas that should not have a reflective surface.
+For example, from the [Fashionable Mirrors](https://github.com/Floogen/DynamicReflections/tree/development/DynamicReflections/Examples/Fashionable%20Mirrors) pack:
+![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDR%5D%20Fashionable%20Mirrors/Masks/table_mirror_mask.png)
+
+This texture contains three "masks" (white rectangles) that will be used to determine where the mirrors shall be drawn.
+
+The actual furniture texture texture can be seen below.
+![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors/assets/table_mirror.png)
+
+&nbsp;
 # Adding Mirror Masks
 
 ### The folder structure
