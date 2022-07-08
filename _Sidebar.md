@@ -1,13 +1,13 @@
+# Map Features
+  * [Using the Mirrors Layer][mirrors_layer]
+  * [Water Reflection Map Properties][water_reflection_map_properties]
+
 # Mirror Furniture
 * [Creating a Content Pack][content_pack]
   * [Pack Structure][pack_file_structure]
   * [Required Properties][required_properties]
   * [Basic Example][basic_example]
   * [Animated Example][animated_example]
-
-# Map Features
-  * [Using the Mirrors Layer][mirrors_layer]
-  * [Water Reflection Map Properties][water_reflection_map_properties]
 
 # Reflection Properties
   * [Water Properties][water_properties]
