@@ -13,11 +13,11 @@ These are map-specific features of the Dynamic Reflections framework.
 #### Mirrors Layer
 This framework adds a new layer (labeled `Mirrors`) that can be used on all maps. Any tiles added to this layer will be reflective, if they are given the appropriate tile properties.
 
-See [Using the Mirrors Layer](https://github.com/Floogen/DynamicReflections/wiki/Using-the-Mirrors-Layer) for more details.
+See [Using the Mirrors Layer](https://github.com/Floogen/DynamicReflections/wiki/Using-the-Mirrors-Layer) for details.
 
 #### Water Map Properties
 Dynamic Reflections enables water reflections for water tiles on all maps.
 
 Players are able to set specific settings for the water reflection behavior (e.g. setting a normal or wavy reflection). Individual maps can override these settings via map properties, allowing for map-specific reflection behavior.
 
-See [Water Reflection Map Properties](https://github.com/Floogen/DynamicReflections/wiki/Water-Reflection-Map-Properties) for more details.
+See [Water Reflection Map Properties](https://github.com/Floogen/DynamicReflections/wiki/Water-Reflection-Map-Properties) for details.
