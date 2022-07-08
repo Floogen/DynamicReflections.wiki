@@ -11,7 +11,7 @@ See [Creating a Content Pack](https://github.com/Floogen/DynamicReflections/wiki
 These are map-specific features of the Dynamic Reflections framework.
 
 #### Mirrors Layer
-This framework adds a new layer (labeled `Mirrors`) that can be used on all maps. Any tiles added to this layer will be reflective, if they are given the appropriate tile properties.
+This framework adds a new layer (`Mirrors`) that can be used on all maps. Any tiles added to this layer will be reflective, if they are given the appropriate tile properties.
 
 See [Using the Mirrors Layer](https://github.com/Floogen/DynamicReflections/wiki/Using-the-Mirrors-Layer) for details.
 
