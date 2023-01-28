@@ -6,7 +6,7 @@ Property | Description | Default
 ------------ | ------------- | -------------
 `AreWaterReflectionsEnabled` | Whether or not water reflections are enabled for this map.<br/>Note that this property will be ignored if the player has water reflections disabled globally. | `true`
 `WaterReflectionDirection` | The direction that the reflection will appear.<br/>[See this section](https://github.com/Floogen/DynamicReflections/wiki/Water-Reflection-Properties#Directions) for details. | `South`
-`WaterReflectionOverlay` | The RGBA color to overlay on the reflection. | `255 255 255 255`
+`WaterReflectionOverlay` | The RGBA color to overlay on the reflection. | `{"B":255,"G":255,"R":255,"A":255}`
 `WaterReflectionOffset` | The coordinate offset to shift the reflection by. | `0 0`
 `IsWaterReflectionWavy` | If set to `T`, the reflection will be wavy and influenced by the respective wave properties. | `F`
 `WaterReflectionWaveSpeed` | The speed of the wavy reflection. | `1.0`
