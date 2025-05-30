@@ -1,4 +1,4 @@
-Dynamic Reflections allows maps to override the player's global water reflection settings via [map properties](https://stardewcommunitywiki.com/Modding:Maps#Map_properties).
+Dynamic Reflections allows maps to override the player's global water reflection settings via [map properties](https://stardewvalleywiki.com/Modding:Maps#Map_properties).
 
 This allows mod authors to have specific water reflection behavior for different locations. If the location does not utilize these settings, the player's global settings will be used instead.
 

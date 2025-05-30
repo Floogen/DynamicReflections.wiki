@@ -4,7 +4,7 @@ Currently only furniture added via [Dynamic Game Assets](https://www.nexusmods.c
 
 ### TL;DR Edition
 1. Create a parent folder with the content pack's name.
-2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
+2. Create and fill in `manifest.json` as a [content pack](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Manifest).
 3. Create a `Masks` folder, add it under the content pack's main folder.
 
     a. Place the mask images (PNG) under here.
@@ -35,7 +35,7 @@ If this is your first time creating a content pack, it may be useful to read the
 # First Steps
 The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[DR] Example Pack`.
 
-After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/%5BSF%5D%20Example%20Pack/manifest.json) as a reference.
+After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/%5BSF%5D%20Example%20Pack/manifest.json) as a reference.
 
 
 For example:
