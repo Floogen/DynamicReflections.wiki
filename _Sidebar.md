@@ -11,7 +11,9 @@
 
 # Reflection Properties
   * [Mirror Properties][mirror_properties]
+  * [Reflective Tile Properties][tile_properties]
   * [Water Properties][water_properties]
+
 
 # SMAPI Commands
   * [Reloading Changes][smapi_reload]
@@ -30,6 +32,7 @@
 
 [mirrors_layer]: https://github.com/Floogen/DynamicReflections/wiki/Using-the-Mirrors-Layer
 [map_properties]: https://github.com/Floogen/DynamicReflections/wiki/Overriding-Water-Properties
+[tile_properties]: https://github.com/Floogen/DynamicReflections/wiki/Reflective-Tile-Properties
 
 
 [smapi_reload]: https://github.com/Floogen/DynamicReflections/wiki/SMAPI-Commands#reloading
