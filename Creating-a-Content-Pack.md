@@ -1,6 +1,6 @@
 A content pack for **Dynamic Reflections** (DR) allows mod authors to add reflective surfaces to modded furniture items.
 
-Currently only furniture added via [Dynamic Game Assets](https://www.nexusmods.com/stardewvalley/mods/9365) is supported.
+Any furniture added to `Data/Furniture` is supported, such as via [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915).
 
 ### TL;DR Edition
 1. Create a parent folder with the content pack's name.
@@ -69,7 +69,7 @@ This texture contains three "masks" (white rectangles) that will be used to dete
 
 The actual furniture texture texture can be seen below.
 
-![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors/assets/table_mirror.png)
+![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BCP%5D%20Fashionable%20Mirrors/assets/table_mirror.png)
 
 &nbsp;
 # Adding Mirror Masks
@@ -111,18 +111,18 @@ An overview of the required properties for `mirrors.json`:
 
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
-`FurnitureId` | **Required**  | The ID of the modded furniture, which must match the required format of `ModId/ItemId` for Dynamic Game Assets. | `N/A`
+`FurnitureId` | **Required**  | The ID of the modded furniture, which should follow the format of `ModId/ItemId`. | `N/A`
 `MaskTexture` | **Required** | The file name (found under the `Masks` folder) of the mask to associated to this furniture. | `N/A`
 `Mirror` | **Required** | The mirror properties to use for this reflective surface.<br/>[See this page](https://github.com/Floogen/DynamicReflections/wiki/Mirror-Properties) for more details. | `N/A`
 
 [See the Mirror Properties page](https://github.com/Floogen/DynamicReflections/wiki/Mirror-Properties) for details on the available properties for mirrors.
 
 ### Basic JSON example
-This is a simple `mirrors.json`, which adds a partially transparent reflection to the Leaning Mirror from the [DGA Fashionable Mirrors](https://github.com/Floogen/DynamicReflections/tree/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors) pack.
+This is a simple `mirrors.json`, which adds a partially transparent reflection to the Leaning Mirror from the [CP Fashionable Mirrors](https://github.com/Floogen/DynamicReflections/tree/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BCP%5D%20Fashionable%20Mirrors) pack.
 
 ```jsonc
 {
-  "FurnitureId": "PeacefulEnd.DGA.FashionableMirrors/Leaning Mirror",
+  "FurnitureId": "PeacefulEnd.CP.FashionableMirrors/LeaningMirror",
   "MaskTexture": "leaning_mirror_mask.png",
   "Mirror": {
     "Dimensions": {
@@ -145,22 +145,22 @@ The corresponding `leaning_mirror_mask.png`, which was given in the `MaskTexture
 
 ![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDR%5D%20Fashionable%20Mirrors/Masks/leaning_mirror_mask.png)
 
-The DGA furniture texture:
+The CP furniture texture:
 
-![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors/assets/leaning_mirror.png)
+![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BCP%5D%20Fashionable%20Mirrors/assets/leaning_mirror.png)
 
 See the [example pack](https://github.com/Floogen/DynamicReflections/tree/development/DynamicReflections/Examples/Fashionable%20Mirrors) for references on how to create mirrors for modded furniture.
 
 ***
 
 ### Animated JSON example
-This is a simple `mirrors.json`, which adds a partially transparent reflection to the Enchanted Mirror from the [DGA Fashionable Mirrors](https://github.com/Floogen/DynamicReflections/tree/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors) pack. Note that the Enchanted Mirror has an animated texture by utilizing [Dynamic Game Assets](https://www.nexusmods.com/stardewvalley/mods/9365). 
+This is a simple `mirrors.json`, which adds a partially transparent reflection to the Enchanted Mirror from the [CP Fashionable Mirrors](https://github.com/Floogen/DynamicReflections/tree/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BCP%5D%20Fashionable%20Mirrors) pack. Note that the Enchanted Mirror has an animated texture by utilizing [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915). 
 
 Animated textures can be masked by having the mask texture be the same size (width and height) as the actual furniture texture.
 
 ```jsonc
 {
-  "FurnitureId": "PeacefulEnd.DGA.FashionableMirrors/Enchanted Mirror",
+  "FurnitureId": "PeacefulEnd.CP.FashionableMirrors/Enchanted Mirror",
   "MaskTexture": "enchanted_mirror_mask.png",
   "Mirror": {
     "Dimensions": {
@@ -187,8 +187,8 @@ The corresponding `enchanted_mirror_mask.png`, which was given in the `MaskTextu
 
 ![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDR%5D%20Fashionable%20Mirrors/Masks/enchanted_mirror_mask.png)
 
-The DGA furniture texture:
+The CP furniture texture:
 
-![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BDGA%5D%20Fashionable%20Mirrors/assets/enchanted_mirror.png)
+![](https://github.com/Floogen/DynamicReflections/blob/development/DynamicReflections/Examples/Fashionable%20Mirrors/%5BCP%5D%20Fashionable%20Mirrors/assets/enchanted_mirror.png)
 
 Notice that the mask texture mimics the size and flow of the original animated texture.
