@@ -3,7 +3,7 @@ Welcome to the Dynamic Reflections wiki!
 ## Mirror Furniture Packs
 Dynamic Reflections allows for reflective or "mirror" surfaces on modded furniture items within Stardew Valley.
 
-Currently only [Dynamic Game Assets](https://www.nexusmods.com/stardewvalley/mods/9365) furniture items are supported.
+Any furniture added to `Data/Furniture` is supported, such as via [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915).
 
 See [Creating a Content Pack](https://github.com/Floogen/DynamicReflections/wiki/Creating-a-Content-Pack) for details on how to create reflective surfaces on furniture.
 
