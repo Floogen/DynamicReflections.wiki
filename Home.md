@@ -15,7 +15,7 @@ This framework adds a new layer (`Mirrors`) that can be used on all maps. Any ti
 
 See [Using the Mirrors Layer](https://github.com/Floogen/DynamicReflections/wiki/Using-the-Mirrors-Layer) for details.
 
-### Reflection Tile Properties
+### Reflective Tile Properties
 Content pack authors can add reflections for tiles on maps, such as allowing a tile-based tree being reflected on the water below. This is done via [Tile Properties](https://stardewvalleywiki.com/Modding:Maps#Tile_properties) and allows for extensive customization.
 
 See [Reflective Tile Properties](https://github.com/Floogen/DynamicReflections/wiki/Reflective-Tile-Properties) for details.
