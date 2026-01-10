@@ -160,7 +160,7 @@ Animated textures can be masked by having the mask texture be the same size (wid
 
 ```jsonc
 {
-  "FurnitureId": "PeacefulEnd.CP.FashionableMirrors/Enchanted Mirror",
+  "FurnitureId": "PeacefulEnd.CP.FashionableMirrors/EnchantedMirror",
   "MaskTexture": "enchanted_mirror_mask.png",
   "Mirror": {
     "Dimensions": {
